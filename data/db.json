@@ -2621,11 +2621,11 @@
     "26.70": {
       "version_number": "26.70",
       "update_title": "Deep Freeze",
-      "description": "26.70, the release of Deep Freeze, is an upcoming game drop for Bedrock Edition set to release on December 8, 2026. It introduces the ice caves, icicles, ice crystals, brittle ice, frostbites, ice balls, the Freezing effect, a new block set for calcite, brick variants of packed ice and snow blocks, updated jukeboxes, and bug fixes.",
-      "server_version": "N/A",
+      "description": "26.70, the release of Deep Freeze, is a game drop for Bedrock Edition released on December 8, 2026. It introduces the ice caves, icicles, ice crystals, brittle ice, frostbites, ice balls, the Freezing effect, a new block set for calcite, brick variants of packed ice and snow blocks, updated jukeboxes, and bug fixes.",
+      "server_version": "1.26.70.3",
       "download_urls": {
-        "linux": "https://www.minecraft.net/bedrockdedicatedserver/bin-linux/bedrock-server-26.70.zip",
-        "windows": "https://www.minecraft.net/bedrockdedicatedserver/bin-win/bedrock-server-26.70.zip"
+        "linux": "https://www.minecraft.net/bedrockdedicatedserver/bin-linux/bedrock-server-1.26.70.3.zip",
+        "windows": "https://www.minecraft.net/bedrockdedicatedserver/bin-win/bedrock-server-1.26.70.3.zip"
       },
       "scraped_preview": true,
       "preview_server_version": "1.26.70.26",
@@ -2681,7 +2681,7 @@
     "27.0": {
       "version_number": "27.0",
       "update_title": "Standard Release",
-      "description": "27.0 is an upcoming minor update for Bedrock Edition with no set release date.",
+      "description": "27.0 is an upcoming minor update for Bedrock Edition set to release in the first quarter of 2027.",
       "server_version": "N/A",
       "download_urls": {
         "linux": "https://www.minecraft.net/bedrockdedicatedserver/bin-linux/bedrock-server-27.0.zip",
