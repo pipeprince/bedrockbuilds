@@ -2681,17 +2681,17 @@
     "27.0": {
       "version_number": "27.0",
       "update_title": "Standard Release",
-      "description": "27.0 is an upcoming minor update for Bedrock Edition set to release in the first quarter of 2027.",
+      "description": "27.0 is an upcoming minor update for Bedrock Edition set to release in the first quarter of 2027, which fixes bugs.",
       "server_version": "N/A",
       "download_urls": {
         "linux": "https://www.minecraft.net/bedrockdedicatedserver/bin-linux/bedrock-server-27.0.zip",
         "windows": "https://www.minecraft.net/bedrockdedicatedserver/bin-win/bedrock-server-27.0.zip"
       },
       "scraped_preview": true,
-      "preview_server_version": "1.27.0.20",
+      "preview_server_version": "1.27.0.22",
       "preview_download_urls": {
-        "linux": "https://www.minecraft.net/bedrockdedicatedserver/bin-linux-preview/bedrock-server-1.27.0.20.zip",
-        "windows": "https://www.minecraft.net/bedrockdedicatedserver/bin-win-preview/bedrock-server-1.27.0.20.zip"
+        "linux": "https://www.minecraft.net/bedrockdedicatedserver/bin-linux-preview/bedrock-server-1.27.0.22.zip",
+        "windows": "https://www.minecraft.net/bedrockdedicatedserver/bin-win-preview/bedrock-server-1.27.0.22.zip"
       }
     }
   }
